@@ -10,12 +10,16 @@ public class Main {
 
            //prompting the user
            System.out.print("Enter the name of the story that you want to read: ");
-           String stories = scanner.nextLine();
+
+           //Dynamically adding the folder to whatever the user types.
+           String stories = "Stories/" + scanner.nextLine();
+
+
 
 
            // create a BufferedReader to manage input stream
            BufferedReader bufReader = new BufferedReader(new FileReader(stories));
-           
+
            String line;
 
            // read until there is no more data
@@ -27,6 +31,9 @@ public class Main {
 
        }catch (IOException e){
            System.out.println(" error");
+
+           //Used to print the actual issue.
+           System.out.println(e.getMessage());
        }
     }
 }
