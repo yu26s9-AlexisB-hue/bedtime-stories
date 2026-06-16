@@ -5,6 +5,7 @@ import java.util.Scanner;
 
 public class Main {
     public static void main(String[] args){
+       System.out.println("dune"+"-"+420);
        try {
            Scanner scanner = new Scanner(System.in);
 
@@ -30,9 +31,7 @@ public class Main {
            bufReader.close();
 
        }catch (IOException e){
-           System.out.println(" error");
-
-           //Used to print the actual issue.
+           System.out.println("error");
            System.out.println(e.getMessage());
        }
     }
